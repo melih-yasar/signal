@@ -6,6 +6,8 @@
 
 An immersive audiovisual experiment that gives sound a living, three-dimensional form.
 
+**Work in progress** — SIGNAL is an experimental project under active development. Features and behavior may change.
+
 [Explore the experience](#experience) · [Get started](#getting-started) · [Privacy](#privacy) · [Tech stack](#built-with)
 
 </div>
